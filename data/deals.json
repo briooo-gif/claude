@@ -1,0 +1,28 @@
+{
+  "_nota": "Pipeline dimostrativa. Il gestionale salva le modifiche nel localStorage del browser; questo file e il seed iniziale.",
+  "commissioneDefault": 20,
+  "stati": ["Lead", "Contattato", "Proposta inviata", "In negoziazione", "Chiuso vinto", "Chiuso perso"],
+  "deals": [
+    { "id": "D-2401", "brand": "Nord Energy", "settore": "Beverage", "creator": "kilo-rvz", "formato": "3 live integration + clip pack", "valore": 7400, "commissione": 20, "stato": "In negoziazione", "prossimoStep": "Rimandare proposta con sconto volume", "scadenza": "2026-09-05", "referente": "Giulia P.", "note": "Vogliono esclusiva categoria 3 mesi: quotare +25%." },
+    { "id": "D-2402", "brand": "Fintly App", "settore": "Finance", "creator": "luna-vale", "formato": "Segment 15 min x4", "valore": 8800, "commissione": 20, "stato": "Chiuso vinto", "prossimoStep": "Prima live 02/09, script da approvare", "scadenza": "2026-09-02", "referente": "Marco D.", "note": "Pagamento 50% anticipo ricevuto." },
+    { "id": "D-2403", "brand": "Casa Buona GDO", "settore": "Retail", "creator": "mara-sole", "formato": "6 live shopping", "valore": 5200, "commissione": 20, "stato": "Proposta inviata", "prossimoStep": "Follow-up telefonico giovedi", "scadenza": "2026-08-29", "referente": "Anna R.", "note": "Budget confermato, manca ok legale." },
+    { "id": "D-2404", "brand": "Voltra Gaming", "settore": "Hardware", "creator": "kilo-rvz", "formato": "Setup showcase + YouTube", "valore": 4300, "commissione": 20, "stato": "Contattato", "prossimoStep": "Inviare media kit aggiornato", "scadenza": "2026-09-12", "referente": "Luca T.", "note": "Interessati al Q4, budget da sbloccare." },
+    { "id": "D-2405", "brand": "Wavemark Audio", "settore": "Audio", "creator": "eli-quattro", "formato": "DJ set branded", "valore": 1900, "commissione": 25, "stato": "Lead", "prossimoStep": "Primo contatto via LinkedIn", "scadenza": "2026-09-20", "referente": "—", "note": "Lead da inbound sito." },
+    { "id": "D-2406", "brand": "Streetline Wear", "settore": "Fashion", "creator": "toby-nix", "formato": "Challenge branded + clip", "valore": 3400, "commissione": 20, "stato": "In negoziazione", "prossimoStep": "Allineare date con calendario live", "scadenza": "2026-09-08", "referente": "Sara M.", "note": "Chiedono 2 round di revisione clip." },
+    { "id": "D-2407", "brand": "Bitwise Cloud", "settore": "SaaS", "creator": "kilo-rvz", "formato": "Sponsor mensile", "valore": 9500, "commissione": 18, "stato": "Chiuso perso", "prossimoStep": "Ricontattare a gennaio", "scadenza": "2026-08-15", "referente": "Dev G.", "note": "Persi su prezzo, sono andati su un competitor a 6.000." }
+  ],
+  "calendario": [
+    { "data": "2026-08-26", "creator": "luna-vale", "ora": "21:00", "piattaforma": "TikTok", "titolo": "Skincare routine + Q&A", "brand": null },
+    { "data": "2026-08-26", "creator": "kilo-rvz", "ora": "18:00", "piattaforma": "Twitch", "titolo": "Ranked climb", "brand": null },
+    { "data": "2026-08-27", "creator": "mara-sole", "ora": "19:30", "piattaforma": "TikTok", "titolo": "Live shopping — cena in 20 min", "brand": "Casa Buona GDO" },
+    { "data": "2026-08-28", "creator": "toby-nix", "ora": "21:00", "piattaforma": "Twitch", "titolo": "Challenge con la chat", "brand": "Streetline Wear" },
+    { "data": "2026-09-02", "creator": "luna-vale", "ora": "21:00", "piattaforma": "Twitch", "titolo": "Segment sponsor 15 min", "brand": "Fintly App" },
+    { "data": "2026-09-03", "creator": "eli-quattro", "ora": "22:00", "piattaforma": "Twitch", "titolo": "DJ set live", "brand": null }
+  ],
+  "pagamenti": [
+    { "id": "F-0091", "deal": "D-2402", "brand": "Fintly App", "importo": 4400, "tipo": "Anticipo 50%", "scadenza": "2026-08-20", "stato": "Incassato" },
+    { "id": "F-0092", "deal": "D-2402", "brand": "Fintly App", "importo": 4400, "tipo": "Saldo", "scadenza": "2026-10-05", "stato": "Da emettere" },
+    { "id": "F-0088", "deal": "D-2403", "brand": "Casa Buona GDO", "importo": 5200, "tipo": "Unica soluzione", "scadenza": "2026-09-30", "stato": "In attesa firma" },
+    { "id": "F-0085", "deal": "D-2401", "brand": "Nord Energy", "importo": 7400, "tipo": "Da definire", "scadenza": "2026-10-15", "stato": "Non emessa" }
+  ]
+}

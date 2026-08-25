@@ -1,0 +1,9 @@
+{
+  "_nota": "CASE STUDY DIMOSTRATIVI. Sostituire con risultati reali e verificabili prima di pubblicare.",
+  "demo": true,
+  "cases": [
+    { "brand": "Energy drink DTC", "settore": "Beverage", "creator": ["Kilo RVZ", "Toby Nix"], "obiettivo": "Lancio gusto nuovo sul target 18-24", "formato": "3 live integration + 12 clip verticali", "risultati": [{ "k": "Reach", "v": "1,4M" }, { "k": "CPM", "v": "4,20 €" }, { "k": "Codici usati", "v": "3.180" }, { "k": "ROAS", "v": "3,1x" }], "quote": "Le live hanno venduto piu della campagna paid dello stesso mese." },
+    { "brand": "App fintech", "settore": "Finance", "creator": ["Luna Vale"], "obiettivo": "Registrazioni verificate su pubblico femminile 25-34", "formato": "Segment 15 min ricorrente x 4 settimane", "risultati": [{ "k": "Iscrizioni", "v": "2.640" }, { "k": "CPA", "v": "8,90 €" }, { "k": "Retention 30gg", "v": "61%" }, { "k": "Clip prodotte", "v": "48" }], "quote": "Il segmento ricorrente ha battuto la one-shot di quasi il doppio sul CPA." },
+    { "brand": "Catena GDO", "settore": "Retail", "creator": ["Mara Sole"], "obiettivo": "Spingere private label in fascia serale", "formato": "6 live shopping con ricetta", "risultati": [{ "k": "Spettatori unici", "v": "310K" }, { "k": "Sell-out referenze", "v": "+28%" }, { "k": "Costo per contatto", "v": "0,11 €" }, { "k": "Sentiment", "v": "94% pos." }], "quote": "Il prodotto in mano, in diretta, con la ricetta: nessun formato converte cosi." }
+  ]
+}

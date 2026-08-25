@@ -1,0 +1,35 @@
+{
+  "_nota": "SINGLE SOURCE OF TRUTH DEL BRAND. Cambia qui e si aggiorna sito, media kit e gestionale.",
+  "nome": "NOVA Talent",
+  "nomeBreve": "NOVA",
+  "claim": "Costruiamo creator che i brand richiamano.",
+  "sottoclaim": "Agenzia di talent management per live streaming su TikTok e Twitch. Crescita, monetizzazione, collaborazioni.",
+  "dominio": "novatalent.it",
+  "email": "brand@novatalent.it",
+  "emailCreator": "join@novatalent.it",
+  "telefono": "+39 000 000 0000",
+  "citta": "Milano, IT",
+  "piva": "IT00000000000",
+  "social": {
+    "instagram": "https://instagram.com/",
+    "tiktok": "https://tiktok.com/",
+    "linkedin": "https://linkedin.com/"
+  },
+  "colori": {
+    "bg": "#0a0a0f",
+    "bgAlt": "#12121c",
+    "surface": "#181826",
+    "border": "#26263a",
+    "text": "#f2f2f7",
+    "textMuted": "#9a9ab0",
+    "accent": "#8b5cf6",
+    "accent2": "#22d3ee",
+    "success": "#34d399",
+    "warn": "#fbbf24",
+    "danger": "#f87171"
+  },
+  "font": {
+    "display": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+    "body": "'Inter', system-ui, -apple-system, sans-serif"
+  }
+}

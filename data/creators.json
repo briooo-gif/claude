@@ -1,0 +1,402 @@
+{
+  "_nota": "DATI DIMOSTRATIVI. Sostituire con il roster reale prima della pubblicazione. Le metriche non sono reali.",
+  "demo": true,
+  "creators": [
+    {
+      "slug": "luna-vale",
+      "nome": "Luna Vale",
+      "handle": "@lunavale",
+      "pronomi": "lei",
+      "categoria": "Just Chatting / Lifestyle",
+      "tier": "A",
+      "bio": "Live quotidiane tra chiacchiere, skincare e reaction. Community femminile 18-34 fortissima sul retention.",
+      "citta": "Milano",
+      "lingue": [
+        "Italiano",
+        "Inglese"
+      ],
+      "piattaforme": {
+        "tiktok": {
+          "handle": "@lunavale",
+          "follower": 412000,
+          "viewMedieLive": 3100,
+          "peakLive": 9800
+        },
+        "twitch": {
+          "handle": "lunavale",
+          "follower": 88000,
+          "ccvMedio": 1450,
+          "peakCcv": 4200
+        },
+        "instagram": {
+          "handle": "@lunavale",
+          "follower": 156000
+        },
+        "youtube": {
+          "handle": "@lunavale",
+          "follower": 41000
+        }
+      },
+      "audience": {
+        "f": 68,
+        "m": 30,
+        "altro": 2,
+        "eta": {
+          "13-17": 6,
+          "18-24": 44,
+          "25-34": 33,
+          "35+": 17
+        },
+        "topPaesi": [
+          "Italia 78%",
+          "Svizzera 6%",
+          "UK 4%"
+        ]
+      },
+      "oreLiveSettimana": 22,
+      "formati": [
+        "Live integration",
+        "Sponsor segment 15 min",
+        "TikTok post",
+        "Story pack",
+        "Unboxing in live"
+      ],
+      "tariffe": {
+        "liveIntegration": 1400,
+        "segment15": 2200,
+        "tiktokPost": 900,
+        "storyPack": 450,
+        "bundleMensile": 6800
+      },
+      "brandFatti": [
+        "Beauty DTC",
+        "App fintech",
+        "Energy drink"
+      ],
+      "esclusivita": [
+        "No gambling",
+        "No fast fashion"
+      ],
+      "colore": "#8b5cf6",
+      "clipping": {
+        "clipPerLive": 8,
+        "viewMediaClip": 20000
+      }
+    },
+    {
+      "slug": "kilo-rvz",
+      "nome": "Kilo RVZ",
+      "handle": "@kilorvz",
+      "pronomi": "lui",
+      "categoria": "FPS / Competitive",
+      "tier": "A",
+      "bio": "Ex pro player. Live ad alta intensita su FPS, ranked climb e coaching. Audience maschile molto spendente su hardware.",
+      "citta": "Roma",
+      "lingue": [
+        "Italiano",
+        "Inglese"
+      ],
+      "piattaforme": {
+        "tiktok": {
+          "handle": "@kilorvz",
+          "follower": 289000,
+          "viewMedieLive": 2400,
+          "peakLive": 7600
+        },
+        "twitch": {
+          "handle": "kilorvz",
+          "follower": 134000,
+          "ccvMedio": 2100,
+          "peakCcv": 8900
+        },
+        "instagram": {
+          "handle": "@kilorvz",
+          "follower": 74000
+        },
+        "youtube": {
+          "handle": "@kilorvz",
+          "follower": 210000
+        }
+      },
+      "audience": {
+        "f": 17,
+        "m": 81,
+        "altro": 2,
+        "eta": {
+          "13-17": 12,
+          "18-24": 47,
+          "25-34": 31,
+          "35+": 10
+        },
+        "topPaesi": [
+          "Italia 71%",
+          "Spagna 8%",
+          "Germania 5%"
+        ]
+      },
+      "oreLiveSettimana": 30,
+      "formati": [
+        "Live integration",
+        "Tournament branded",
+        "Setup showcase",
+        "YouTube long form",
+        "TikTok clip pack"
+      ],
+      "tariffe": {
+        "liveIntegration": 1800,
+        "segment15": 2800,
+        "tiktokPost": 1100,
+        "storyPack": 500,
+        "bundleMensile": 9500
+      },
+      "brandFatti": [
+        "Brand periferiche gaming",
+        "Publisher AAA",
+        "ISP fibra"
+      ],
+      "esclusivita": [
+        "No betting non ADM",
+        "Esclusiva categoria periferiche"
+      ],
+      "colore": "#22d3ee",
+      "clipping": {
+        "clipPerLive": 8,
+        "viewMediaClip": 14000
+      }
+    },
+    {
+      "slug": "mara-sole",
+      "nome": "Mara Sole",
+      "handle": "@marasole",
+      "pronomi": "lei",
+      "categoria": "Cucina / Food live",
+      "tier": "B",
+      "bio": "Live shopping food. Converte come pochi: ricette in diretta con prodotto in mano e link in bio.",
+      "citta": "Napoli",
+      "lingue": [
+        "Italiano"
+      ],
+      "piattaforme": {
+        "tiktok": {
+          "handle": "@marasole",
+          "follower": 178000,
+          "viewMedieLive": 1900,
+          "peakLive": 5200
+        },
+        "twitch": {
+          "handle": "marasole",
+          "follower": 21000,
+          "ccvMedio": 380,
+          "peakCcv": 1100
+        },
+        "instagram": {
+          "handle": "@marasole",
+          "follower": 93000
+        },
+        "youtube": {
+          "handle": "@marasole",
+          "follower": 18000
+        }
+      },
+      "audience": {
+        "f": 74,
+        "m": 24,
+        "altro": 2,
+        "eta": {
+          "13-17": 3,
+          "18-24": 21,
+          "25-34": 38,
+          "35+": 38
+        },
+        "topPaesi": [
+          "Italia 89%",
+          "Germania 3%"
+        ]
+      },
+      "oreLiveSettimana": 14,
+      "formati": [
+        "Live shopping",
+        "Ricetta branded",
+        "TikTok post",
+        "Affiliate link"
+      ],
+      "tariffe": {
+        "liveIntegration": 800,
+        "segment15": 1300,
+        "tiktokPost": 550,
+        "storyPack": 280,
+        "bundleMensile": 3600
+      },
+      "brandFatti": [
+        "Elettrodomestici",
+        "GDO",
+        "Brand pasta"
+      ],
+      "esclusivita": [
+        "No integratori dimagranti"
+      ],
+      "colore": "#fbbf24",
+      "clipping": {
+        "clipPerLive": 6,
+        "viewMediaClip": 9000
+      }
+    },
+    {
+      "slug": "toby-nix",
+      "nome": "Toby Nix",
+      "handle": "@tobynix",
+      "pronomi": "loro",
+      "categoria": "Variety / IRL",
+      "tier": "B",
+      "bio": "Variety streamer: IRL, react, minigiochi con la chat. Community iper-partecipativa, ottimo per attivazioni interattive.",
+      "citta": "Torino",
+      "lingue": [
+        "Italiano",
+        "Inglese"
+      ],
+      "piattaforme": {
+        "tiktok": {
+          "handle": "@tobynix",
+          "follower": 134000,
+          "viewMedieLive": 1500,
+          "peakLive": 4300
+        },
+        "twitch": {
+          "handle": "tobynix",
+          "follower": 57000,
+          "ccvMedio": 890,
+          "peakCcv": 3100
+        },
+        "instagram": {
+          "handle": "@tobynix",
+          "follower": 38000
+        },
+        "youtube": {
+          "handle": "@tobynix",
+          "follower": 26000
+        }
+      },
+      "audience": {
+        "f": 41,
+        "m": 55,
+        "altro": 4,
+        "eta": {
+          "13-17": 9,
+          "18-24": 51,
+          "25-34": 29,
+          "35+": 11
+        },
+        "topPaesi": [
+          "Italia 74%",
+          "UK 7%",
+          "Francia 4%"
+        ]
+      },
+      "oreLiveSettimana": 25,
+      "formati": [
+        "Live integration",
+        "Challenge branded",
+        "Chat activation",
+        "TikTok clip pack"
+      ],
+      "tariffe": {
+        "liveIntegration": 700,
+        "segment15": 1150,
+        "tiktokPost": 480,
+        "storyPack": 240,
+        "bundleMensile": 3100
+      },
+      "brandFatti": [
+        "Beverage",
+        "App delivery",
+        "Brand streetwear"
+      ],
+      "esclusivita": [
+        "No gambling"
+      ],
+      "colore": "#34d399",
+      "clipping": {
+        "clipPerLive": 8,
+        "viewMediaClip": 6500
+      }
+    },
+    {
+      "slug": "eli-quattro",
+      "nome": "Eli Quattro",
+      "handle": "@eliquattro",
+      "pronomi": "lui",
+      "categoria": "Music / DJ set live",
+      "tier": "C",
+      "bio": "DJ set in diretta e produzione musicale. Fascia emergente in crescita rapida, ottimo costo per mille.",
+      "citta": "Bologna",
+      "lingue": [
+        "Italiano",
+        "Inglese",
+        "Spagnolo"
+      ],
+      "piattaforme": {
+        "tiktok": {
+          "handle": "@eliquattro",
+          "follower": 62000,
+          "viewMedieLive": 900,
+          "peakLive": 2600
+        },
+        "twitch": {
+          "handle": "eliquattro",
+          "follower": 14000,
+          "ccvMedio": 310,
+          "peakCcv": 980
+        },
+        "instagram": {
+          "handle": "@eliquattro",
+          "follower": 22000
+        },
+        "youtube": {
+          "handle": "@eliquattro",
+          "follower": 9000
+        }
+      },
+      "audience": {
+        "f": 44,
+        "m": 53,
+        "altro": 3,
+        "eta": {
+          "13-17": 7,
+          "18-24": 49,
+          "25-34": 33,
+          "35+": 11
+        },
+        "topPaesi": [
+          "Italia 62%",
+          "Spagna 11%",
+          "Germania 7%"
+        ]
+      },
+      "oreLiveSettimana": 12,
+      "formati": [
+        "DJ set branded",
+        "Live integration",
+        "TikTok post",
+        "Sound design per brand"
+      ],
+      "tariffe": {
+        "liveIntegration": 400,
+        "segment15": 650,
+        "tiktokPost": 280,
+        "storyPack": 150,
+        "bundleMensile": 1800
+      },
+      "brandFatti": [
+        "Brand cuffie",
+        "Festival",
+        "App streaming musicale"
+      ],
+      "esclusivita": [],
+      "colore": "#f472b6",
+      "clipping": {
+        "clipPerLive": 8,
+        "viewMediaClip": 3000
+      }
+    }
+  ]
+}

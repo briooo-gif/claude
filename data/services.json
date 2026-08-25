@@ -1,0 +1,24 @@
+{
+  "servizi": [
+    { "id": "talent", "titolo": "Talent Management", "icona": "⭐", "desc": "Gestiamo il creator end-to-end: piano editoriale live, calendario, crescita, salute mentale e carico di lavoro. Il creator streamma, noi facciamo il resto.", "deliverable": ["Piano live settimanale", "Content strategy multipiattaforma", "Gestione community e mod team", "Career roadmap a 12 mesi"] },
+    { "id": "brand", "titolo": "Brand Partnership", "icona": "🤝", "desc": "Colleghiamo brand e creator con attivazioni live che vendono davvero, non solo impression. Brief, negoziazione, contratto, esecuzione, report.", "deliverable": ["Matching creator/brand su dati", "Media plan e pricing", "Contratti e compliance", "Report post-campagna con CPM/CPA reali"] },
+    { "id": "growth", "titolo": "Growth & Monetizzazione", "icona": "📈", "desc": "Portiamo il canale da hobby a business: gift TikTok, sub e bits Twitch, affiliate, merch, membership. Diversifichiamo le entrate.", "deliverable": ["Audit canale e funnel", "Ottimizzazione orari e format", "Setup revenue stream multipli", "Dashboard entrate mensile"] },
+    { "id": "produzione", "titolo": "Produzione & Clipping", "icona": "🎬", "desc": "Overlay, scene, branding grafico e una macchina di clipping che trasforma ogni live in decine di short verticali.", "deliverable": ["Identita visiva canale", "Overlay e alert custom", "Clipping quotidiano short", "Distribuzione multipiattaforma"] },
+    { "id": "legal", "titolo": "Legal & Amministrazione", "icona": "📄", "desc": "Contratti, fatturazione, gestione fiscale del creator, tutela dell'immagine e dei diritti. Zero sorprese.", "deliverable": ["Contratto di rappresentanza", "Modelli contratto brand", "Supporto fiscale e P.IVA", "Tutela immagine e copyright"] },
+    { "id": "scouting", "titolo": "Scouting", "icona": "🔍", "desc": "Cerchiamo e formiamo talenti emergenti. Se hai meno di 5.000 follower ma live costanti, ci interessi comunque.", "deliverable": ["Talent scouting continuo", "Programma rookie 90 giorni", "Mentorship 1:1", "Accesso al network brand"] }
+  ],
+  "processo": [
+    { "step": "01", "titolo": "Brief", "desc": "Obiettivo, target, budget, KPI. In 48h abbiamo il quadro." },
+    { "step": "02", "titolo": "Matching", "desc": "Selezioniamo i creator sui dati di audience, non sulle sensazioni." },
+    { "step": "03", "titolo": "Media plan", "desc": "Formati, date, stime di reach e conversione, pricing trasparente." },
+    { "step": "04", "titolo": "Esecuzione", "desc": "Produzione, script, prove tecniche, live. Un referente unico." },
+    { "step": "05", "titolo": "Report", "desc": "Numeri reali entro 7 giorni: reach, CPM, click, conversioni, clip." }
+  ],
+  "faq": [
+    { "q": "Quanto costa una campagna?", "a": "Le attivazioni singole partono da circa 400 euro con un creator emergente. Una campagna multi-creator strutturata si colloca in genere tra 5.000 e 25.000 euro. Costruiamo il piano sul budget, non il contrario." },
+    { "q": "Come selezionate i creator per il mio brand?", "a": "Partiamo dai dati di audience: demografica, paesi, orari di picco, tasso di interazione in live e storico delle conversioni sulle campagne precedenti. Poi valutiamo il fit editoriale e i vincoli di esclusiva." },
+    { "q": "Che risultati posso aspettarmi?", "a": "Dipende da formato e categoria. Nelle live integration lavoriamo con CPM contrattualizzati e tracciamo il traffico con link e codici dedicati, cosi il risultato e misurabile e non interpretabile." },
+    { "q": "Sono un creator, come entro in agenzia?", "a": "Scrivici. Guardiamo costanza delle live, retention e rapporto con la community prima dei numeri assoluti. Abbiamo un percorso dedicato ai profili emergenti." },
+    { "q": "Che percentuale trattenete sul creator?", "a": "Modello a commissione sulle collaborazioni procurate dall'agenzia, con percentuale decrescente al crescere del volume. Nessun costo fisso a carico del creator." }
+  ]
+}

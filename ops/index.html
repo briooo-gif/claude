@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestionale agenzia</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%238b5cf6%27/%3E%3Cstop offset=%271%27 stop-color=%27%2322d3ee%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230a0a0f%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27url(%23g)%27/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg,#0a0a0f);color:var(--tx,#f2f2f7);font-family:Inter,system-ui,sans-serif;font-size:15px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0}
+.top{border-bottom:1px solid var(--bd);padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);z-index:20}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:'Space Grotesk',sans-serif;font-weight:700}
+.dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--ac),var(--a2))}
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap}
+.tab{background:none;border:1px solid var(--bd);color:var(--mut);padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.87rem;transition:.2s}
+.tab:hover{color:var(--tx)}
+.tab.on{background:var(--ac);border-color:var(--ac);color:#0a0a0f;font-weight:600}
+main{padding:1.5rem;max-width:1400px;margin:0 auto}
+.view{display:none}.view.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--bd);border:1px solid var(--bd);border-radius:14px;overflow:hidden;margin-bottom:1.5rem}
+.kpi{background:var(--sf);padding:1.1rem 1.2rem}
+.kpi b{display:block;font-family:'Space Grotesk',sans-serif;font-size:1.6rem}
+.kpi span{font-size:.75rem;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.kpi small{display:block;font-size:.75rem;margin-top:.3rem}
+.board{display:grid;grid-template-columns:repeat(6,minmax(215px,1fr));gap:.8rem;overflow-x:auto;padding-bottom:.8rem}
+.col{background:var(--alt);border:1px solid var(--bd);border-radius:14px;padding:.8rem;min-height:180px}
+.col h3{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin-bottom:.2rem}
+.col .tot{font-size:.75rem;color:var(--ac);font-weight:600;margin-bottom:.8rem;display:block}
+.deal{background:var(--sf);border:1px solid var(--bd);border-left:3px solid var(--cc,var(--ac));border-radius:10px;padding:.75rem;margin-bottom:.6rem;cursor:grab;transition:.18s}
+.deal:hover{border-color:var(--ac);transform:translateY(-2px)}
+.deal.drag{opacity:.4}
+.col.over{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 8%,var(--alt))}
+.deal b{display:block;font-size:.93rem;margin-bottom:.15rem}
+.deal .m{font-size:.75rem;color:var(--mut);line-height:1.5}
+.deal .v{font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--a2);font-size:1rem;margin-top:.4rem}
+.deal .due{font-size:.72rem;margin-top:.35rem}
+.late{color:var(--dg)}.soon{color:var(--wn)}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th{text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--mut);padding:.6rem .7rem;border-bottom:1px solid var(--bd);font-weight:600;white-space:nowrap}
+td{padding:.75rem .7rem;border-bottom:1px solid var(--bd)}
+tr:hover td{background:var(--sf)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+.pill{font-size:.72rem;padding:.22rem .6rem;border-radius:6px;border:1px solid var(--bd);background:var(--sf);white-space:nowrap}
+.pill.ok{color:var(--sc);border-color:color-mix(in srgb,var(--sc) 40%,transparent)}
+.pill.wn{color:var(--wn);border-color:color-mix(in srgb,var(--wn) 40%,transparent)}
+.pill.dg{color:var(--dg);border-color:color-mix(in srgb,var(--dg) 40%,transparent)}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:1.3rem;margin-bottom:1rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1rem}
+.h2{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ac);font-weight:700;margin:0 0 .9rem}
+.day{border-left:2px solid var(--ac);padding-left:.9rem;margin-bottom:1.2rem}
+.day .d{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin-bottom:.5rem}
+.slot{display:flex;gap:.8rem;align-items:baseline;padding:.5rem 0;border-bottom:1px solid var(--bd);font-size:.88rem}
+.slot .t{font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--a2);min-width:48px}
+.bar{height:6px;background:var(--alt);border-radius:4px;overflow:hidden;margin-top:.4rem}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--a2))}
+input,select{background:var(--bg);border:1px solid var(--bd);color:var(--tx);border-radius:8px;padding:.5rem .7rem;font-family:inherit;font-size:.88rem}
+.btn{background:var(--ac);color:#0a0a0f;border:0;border-radius:8px;padding:.5rem 1rem;font-weight:600;cursor:pointer;font-family:inherit;font-size:.85rem}
+.btn.g{background:transparent;border:1px solid var(--bd);color:var(--tx)}
+.hint{font-size:.8rem;color:var(--mut)}
+.warn{background:color-mix(in srgb,var(--wn) 12%,var(--bg));border:1px solid color-mix(in srgb,var(--wn) 35%,transparent);color:var(--wn);font-size:.82rem;padding:.6rem .9rem;border-radius:8px;margin-bottom:1.2rem}
+@media(max-width:900px){.board{grid-template-columns:repeat(6,minmax(200px,1fr))}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo"><span class="dot"></span><span id="bName">—</span> · Gestionale</div>
+  <div class="tabs">
+    <button class="tab on" data-v="pipeline">Pipeline</button>
+    <button class="tab" data-v="roster">Roster</button>
+    <button class="tab" data-v="calendario">Calendario live</button>
+    <button class="tab" data-v="revenue">Revenue &amp; split</button>
+    <button class="tab" data-v="pagamenti">Pagamenti</button>
+  </div>
+  <div style="display:flex;gap:.5rem"><button class="btn g" id="reset">Ripristina seed</button></div>
+</div>
+
+<main>
+  <div class="warn" id="warn">Dati dimostrativi. Le modifiche restano nel browser (localStorage) e non toccano i file del repo — usa "Ripristina seed" per ripartire dai JSON.</div>
+
+  <section class="view on" id="v-pipeline">
+    <div class="kpis" id="kpiPipe"></div>
+    <p class="hint" style="margin:0 0 .9rem">Trascina una scheda tra le colonne per aggiornare lo stato.</p>
+    <div class="board" id="board"></div>
+  </section>
+
+  <section class="view" id="v-roster">
+    <div class="kpis" id="kpiRoster"></div>
+    <div class="card" style="padding:0;overflow-x:auto"><table id="tRoster"></table></div>
+  </section>
+
+  <section class="view" id="v-calendario">
+    <div id="cal"></div>
+  </section>
+
+  <section class="view" id="v-revenue">
+    <div class="kpis" id="kpiRev"></div>
+    <div class="grid2">
+      <div class="card"><h3 class="h2">Split per creator (deal vinti)</h3><div id="splitCre"></div></div>
+      <div class="card"><h3 class="h2">Calcolatore split</h3>
+        <div style="display:grid;gap:.7rem;max-width:340px">
+          <label class="hint">Valore deal (€)<br><input type="number" id="cVal" value="5000" style="width:100%;margin-top:.3rem"></label>
+          <label class="hint">Commissione agenzia (%)<br><input type="number" id="cPct" value="20" style="width:100%;margin-top:.3rem"></label>
+          <label class="hint">Costi di produzione (€)<br><input type="number" id="cCost" value="300" style="width:100%;margin-top:.3rem"></label>
+        </div>
+        <div class="kpis" style="margin-top:1.1rem" id="calcOut"></div>
+        <p class="hint" style="margin:.8rem 0 0">Importi al lordo di IVA e imposte. Non e una consulenza fiscale: valida il modello con il tuo commercialista.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="v-pagamenti">
+    <div class="kpis" id="kpiPag"></div>
+    <div class="card" style="padding:0;overflow-x:auto"><table id="tPag"></table></div>
+  </section>
+</main>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const nf=new Intl.NumberFormat('it-IT');
+const eur=n=>new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n||0);
+const k=n=>n>=1e6?(n/1e6).toFixed(1).replace('.0','')+'M':n>=1e3?Math.round(n/1e3)+'K':nf.format(n);
+const esc=s=>String(s??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='agency-ops-v1';
+let BRAND,CRE=[],DB=null,SEED=null;
+
+const load=p=>fetch('../'+p).then(r=>{if(!r.ok)throw new Error(p);return r.json()});
+
+Promise.all([load('brand/brand.json'),load('data/creators.json'),load('data/deals.json')])
+ .then(([b,c,d])=>{
+   BRAND=b;CRE=c.creators;SEED=d;
+   const r=document.documentElement.style, m={bg:'--bg',bgAlt:'--alt',surface:'--sf',border:'--bd',text:'--tx',textMuted:'--mut',accent:'--ac',accent2:'--a2',success:'--sc',warn:'--wn',danger:'--dg'};
+   Object.entries(m).forEach(([x,v])=>r.setProperty(v,b.colori[x]));
+   $('#bName').textContent=b.nome; document.title=b.nome+' · Gestionale';
+   if(!d.demo && !d._nota) $('#warn').hidden=true;
+   let saved=null; try{saved=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+   DB=saved||structuredClone(d);
+   renderAll();
+ }).catch(e=>{document.body.insertAdjacentHTML('afterbegin',
+   `<div class="warn" style="margin:1rem">Dati non caricati (${esc(e.message)}). Servi il repo con <code>./serve.sh</code> e apri /ops/.</div>`)});
+
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){}};
+const creNome=s=>CRE.find(c=>c.slug===s)?.nome||s;
+const creCol=s=>CRE.find(c=>c.slug===s)?.colore||'#8b5cf6';
+const oggi=()=>new Date(new Date().toDateString());
+const gg=d=>Math.round((new Date(d)-oggi())/864e5);
+
+function renderAll(){renderPipe();renderRoster();renderCal();renderRev();renderPag();}
+
+/* ---------- pipeline ---------- */
+function renderPipe(){
+  const aperti=DB.deals.filter(d=>!d.stato.startsWith('Chiuso'));
+  const vinti=DB.deals.filter(d=>d.stato==='Chiuso vinto');
+  const persi=DB.deals.filter(d=>d.stato==='Chiuso perso');
+  const val=a=>a.reduce((s,d)=>s+d.valore,0);
+  const comm=a=>a.reduce((s,d)=>s+d.valore*d.commissione/100,0);
+  const wr=vinti.length+persi.length?Math.round(vinti.length/(vinti.length+persi.length)*100):0;
+  $('#kpiPipe').innerHTML=[
+    ['Pipeline aperta',eur(val(aperti)),aperti.length+' deal in corso'],
+    ['Margine potenziale',eur(comm(aperti)),'commissione agenzia'],
+    ['Chiuso vinto',eur(val(vinti)),vinti.length+' deal'],
+    ['Win rate',wr+'%',vinti.length+' su '+(vinti.length+persi.length)],
+    ['Deal medio',eur(DB.deals.length?val(DB.deals)/DB.deals.length:0),'valore medio']
+  ].map(([l,v,s])=>`<div class="kpi"><span>${esc(l)}</span><b>${esc(v)}</b><small class="hint">${esc(s)}</small></div>`).join('');
+
+  $('#board').innerHTML=DB.stati.map(st=>{
+    const ds=DB.deals.filter(d=>d.stato===st);
+    return `<div class="col" data-stato="${esc(st)}"><h3>${esc(st)}</h3><span class="tot">${ds.length} · ${eur(ds.reduce((s,d)=>s+d.valore,0))}</span>
+      ${ds.map(d=>{
+        const n=gg(d.scadenza);
+        const cls=n<0?'late':n<=5?'soon':'hint';
+        const txt=n<0?`in ritardo di ${-n}gg`:n===0?'oggi':`tra ${n} giorni`;
+        return `<div class="deal" draggable="true" data-id="${esc(d.id)}" style="--cc:${esc(creCol(d.creator))}">
+          <b>${esc(d.brand)}</b>
+          <div class="m">${esc(creNome(d.creator))} · ${esc(d.formato)}</div>
+          <div class="v">${eur(d.valore)} <span style="font-size:.7rem;color:var(--mut);font-weight:400">→ ${eur(d.valore*d.commissione/100)} agenzia</span></div>
+          <div class="due ${cls}">▸ ${esc(d.prossimoStep)} · ${txt}</div></div>`}).join('')}
+    </div>`}).join('');
+  dnd();
+}
+
+function dnd(){
+  let id=null;
+  $$('.deal').forEach(el=>{
+    el.addEventListener('dragstart',e=>{id=el.dataset.id;el.classList.add('drag');e.dataTransfer.effectAllowed='move'});
+    el.addEventListener('dragend',()=>el.classList.remove('drag'));
+  });
+  $$('.col').forEach(col=>{
+    col.addEventListener('dragover',e=>{e.preventDefault();col.classList.add('over')});
+    col.addEventListener('dragleave',()=>col.classList.remove('over'));
+    col.addEventListener('drop',e=>{
+      e.preventDefault();col.classList.remove('over');
+      const d=DB.deals.find(x=>x.id===id); if(!d)return;
+      d.stato=col.dataset.stato; save(); renderAll();
+    });
+  });
+}
+
+/* ---------- roster ---------- */
+function renderRoster(){
+  const reach=CRE.reduce((s,c)=>s+Object.values(c.piattaforme).reduce((a,p)=>a+(p.follower||0),0),0);
+  const ore=CRE.reduce((s,c)=>s+c.oreLiveSettimana,0);
+  const fat=DB.deals.filter(d=>d.stato==='Chiuso vinto').reduce((s,d)=>s+d.valore,0);
+  $('#kpiRoster').innerHTML=[['Creator',CRE.length,'a contratto'],['Reach aggregata',k(reach),'follower totali'],['Ore live',ore+'h','a settimana'],['Fatturato chiuso',eur(fat),'deal vinti']]
+    .map(([l,v,s])=>`<div class="kpi"><span>${esc(l)}</span><b>${esc(v)}</b><small class="hint">${esc(s)}</small></div>`).join('');
+
+  $('#tRoster').innerHTML=`<tr><th>Creator</th><th>Categoria</th><th>Tier</th><th class="r">TikTok</th><th class="r">Twitch CCV</th><th class="r">Ore/sett</th><th class="r">Deal aperti</th><th class="r">Vinto YTD</th><th class="r">Media kit</th></tr>`+
+  CRE.map(c=>{
+    const mine=DB.deals.filter(d=>d.creator===c.slug);
+    const ap=mine.filter(d=>!d.stato.startsWith('Chiuso'));
+    const vi=mine.filter(d=>d.stato==='Chiuso vinto').reduce((s,d)=>s+d.valore,0);
+    return `<tr><td><b style="color:${esc(c.colore)}">${esc(c.nome)}</b><div class="hint">${esc(c.handle)}</div></td>
+      <td class="hint">${esc(c.categoria)}</td><td><span class="pill">${esc(c.tier)}</span></td>
+      <td class="r">${k(c.piattaforme.tiktok?.follower||0)}</td><td class="r">${nf.format(c.piattaforme.twitch?.ccvMedio||0)}</td>
+      <td class="r">${c.oreLiveSettimana}h</td><td class="r">${ap.length} · ${eur(ap.reduce((s,d)=>s+d.valore,0))}</td>
+      <td class="r" style="color:var(--sc)">${eur(vi)}</td>
+      <td class="r"><a href="../mediakit/out/${esc(c.slug)}.html" target="_blank" rel="noopener" style="color:var(--a2)">apri ↗</a></td></tr>`}).join('');
+}
+
+/* ---------- calendario ---------- */
+function renderCal(){
+  const byDay={};
+  [...DB.calendario].sort((a,b)=>a.data.localeCompare(b.data)||a.ora.localeCompare(b.ora))
+    .forEach(s=>(byDay[s.data]??=[]).push(s));
+  $('#cal').innerHTML=Object.entries(byDay).map(([d,slots])=>{
+    const dt=new Date(d);
+    const n=gg(d);
+    return `<div class="day"><div class="d">${dt.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'})} ${n===0?'· oggi':n>0?'· tra '+n+'gg':''}</div>
+      ${slots.map(s=>`<div class="slot"><span class="t">${esc(s.ora)}</span>
+        <span style="color:${esc(creCol(s.creator))};font-weight:600;min-width:110px">${esc(creNome(s.creator))}</span>
+        <span class="pill">${esc(s.piattaforma)}</span>
+        <span>${esc(s.titolo)}</span>
+        ${s.brand?`<span class="pill ok">sponsor: ${esc(s.brand)}</span>`:''}</div>`).join('')}</div>`}).join('')
+    || '<p class="hint">Nessuna live in calendario.</p>';
+}
+
+/* ---------- revenue ---------- */
+function renderRev(){
+  const vinti=DB.deals.filter(d=>d.stato==='Chiuso vinto');
+  const gross=vinti.reduce((s,d)=>s+d.valore,0);
+  const agency=vinti.reduce((s,d)=>s+d.valore*d.commissione/100,0);
+  $('#kpiRev').innerHTML=[['Fatturato lordo',eur(gross),'deal vinti'],['Quota agenzia',eur(agency),'commissioni'],['Quota creator',eur(gross-agency),'netto pre-imposte'],['Commissione media',(gross?Math.round(agency/gross*100):0)+'%','sul lordo']]
+    .map(([l,v,s])=>`<div class="kpi"><span>${esc(l)}</span><b>${esc(v)}</b><small class="hint">${esc(s)}</small></div>`).join('');
+
+  const perCre=CRE.map(c=>{
+    const mine=vinti.filter(d=>d.creator===c.slug);
+    const g=mine.reduce((s,d)=>s+d.valore,0);
+    const a=mine.reduce((s,d)=>s+d.valore*d.commissione/100,0);
+    return {c,g,a,n:mine.length};
+  }).sort((x,y)=>y.g-x.g);
+  const max=Math.max(...perCre.map(p=>p.g),1);
+  $('#splitCre').innerHTML=perCre.map(p=>`<div style="margin-bottom:1rem">
+    <div style="display:flex;justify-content:space-between;font-size:.88rem"><span style="color:${esc(p.c.colore)};font-weight:600">${esc(p.c.nome)}</span><span>${eur(p.g)} <span class="hint">· ${p.n} deal</span></span></div>
+    <div class="bar"><i style="width:${p.g/max*100}%"></i></div>
+    <div class="hint" style="font-size:.75rem">creator ${eur(p.g-p.a)} · agenzia ${eur(p.a)}</div></div>`).join('');
+  calc();
+}
+function calc(){
+  const v=+$('#cVal').value||0,p=+$('#cPct').value||0,c=+$('#cCost').value||0;
+  const ag=v*p/100, cr=v-ag-c;
+  $('#calcOut').innerHTML=[['Lordo brand',eur(v)],['Agenzia',eur(ag)],['Produzione',eur(c)],['Al creator',eur(cr)]]
+    .map(([l,x])=>`<div class="kpi"><span>${esc(l)}</span><b>${esc(x)}</b></div>`).join('');
+}
+['#cVal','#cPct','#cCost'].forEach(s=>document.addEventListener('input',e=>{if(e.target.matches(s))calc()}));
+
+/* ---------- pagamenti ---------- */
+function renderPag(){
+  const cls={'Incassato':'ok','Da emettere':'wn','In attesa firma':'wn','Non emessa':'dg'};
+  const inc=DB.pagamenti.filter(p=>p.stato==='Incassato').reduce((s,p)=>s+p.importo,0);
+  const att=DB.pagamenti.filter(p=>p.stato!=='Incassato').reduce((s,p)=>s+p.importo,0);
+  const scaduti=DB.pagamenti.filter(p=>p.stato!=='Incassato'&&gg(p.scadenza)<0);
+  $('#kpiPag').innerHTML=[['Incassato',eur(inc),DB.pagamenti.filter(p=>p.stato==='Incassato').length+' fatture'],['Da incassare',eur(att),DB.pagamenti.filter(p=>p.stato!=='Incassato').length+' aperte'],['Scadute',eur(scaduti.reduce((s,p)=>s+p.importo,0)),scaduti.length+' da sollecitare']]
+    .map(([l,v,s])=>`<div class="kpi"><span>${esc(l)}</span><b>${esc(v)}</b><small class="hint">${esc(s)}</small></div>`).join('');
+
+  $('#tPag').innerHTML=`<tr><th>Fattura</th><th>Brand</th><th>Deal</th><th>Tipo</th><th class="r">Importo</th><th>Scadenza</th><th>Stato</th></tr>`+
+  [...DB.pagamenti].sort((a,b)=>a.scadenza.localeCompare(b.scadenza)).map(p=>{
+    const n=gg(p.scadenza), late=p.stato!=='Incassato'&&n<0;
+    return `<tr><td><b>${esc(p.id)}</b></td><td>${esc(p.brand)}</td><td class="hint">${esc(p.deal)}</td><td class="hint">${esc(p.tipo)}</td>
+      <td class="r"><b>${eur(p.importo)}</b></td>
+      <td class="${late?'late':''}">${new Date(p.scadenza).toLocaleDateString('it-IT')}${late?' · scaduta':''}</td>
+      <td><span class="pill ${cls[p.stato]||''}">${esc(p.stato)}</span></td></tr>`}).join('');
+}
+
+/* ---------- nav ---------- */
+$$('.tab').forEach(t=>t.onclick=()=>{
+  $$('.tab').forEach(x=>x.classList.toggle('on',x===t));
+  $$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+t.dataset.v));
+});
+$('#reset').onclick=()=>{
+  if(!confirm('Ripristinare i dati dal file data/deals.json? Le modifiche fatte nel browser andranno perse.'))return;
+  localStorage.removeItem(KEY);DB=structuredClone(SEED);renderAll();
+};
+</script>
+</body>
+</html>
