@@ -1,12 +1,16 @@
 {
   "_nota": "SINGLE SOURCE OF TRUTH DEL BRAND. Cambia qui e si aggiorna sito, media kit e gestionale.",
-  "nome": "NOVA Talent",
-  "nomeBreve": "NOVA",
-  "claim": "Costruiamo creator che i brand richiamano.",
-  "sottoclaim": "Agenzia di talent management per live streaming su TikTok e Twitch. Crescita, monetizzazione, collaborazioni.",
-  "dominio": "novatalent.it",
-  "email": "brand@novatalent.it",
-  "emailCreator": "join@novatalent.it",
+  "nome": "Vetrina Influencer",
+  "nomeBreve": "Vetrina",
+  "claim": "I creator giusti, già in vetrina.",
+  "sottoclaim": "Agenzia di talent management per creator che fanno live su TikTok e Twitch. Crescita, monetizzazione, collaborazioni con i brand.",
+  "hero": {
+    "testo": "Il posto dove i brand",
+    "evidenza": "trovano i creator giusti."
+  },
+  "dominio": "vetrinainfluencer.it",
+  "email": "brand@vetrinainfluencer.it",
+  "emailCreator": "join@vetrinainfluencer.it",
   "telefono": "+39 000 000 0000",
   "citta": "Milano, IT",
   "piva": "IT00000000000",

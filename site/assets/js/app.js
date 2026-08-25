@@ -48,6 +48,7 @@ function applyBrand(b) {
     else if (key === 'mailtoCreator') el.href = 'mailto:' + b.emailCreator;
     else if (b.social[key]) el.href = b.social[key];
   });
+  $('#heroTitolo').innerHTML = `${esc(b.hero.testo)}<br><span>${esc(b.hero.evidenza)}</span>`;
   document.title = `${b.nome} · Agenzia creator live TikTok e Twitch`;
   $('#yy').textContent = new Date().getFullYear();
 }
