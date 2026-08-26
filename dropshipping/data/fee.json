@@ -1,0 +1,26 @@
+{
+  "_avvertenza": "SEGNAPOSTO. Le commissioni eBay cambiano per categoria, paese e tipo di account. Compila i valori leggendo la pagina tariffe ufficiale della TUA categoria, poi metti verificato: true e la data. Finché verificato e' false il calcolatore avvisa a ogni esecuzione.",
+  "verificato": false,
+  "fonte": "ebay.it -> Tariffe di vendita / Seller Hub -> Tariffe",
+  "aggiornatoIl": "",
+  "valuta": "EUR",
+  "categoriaRiferimento": "",
+
+  "commissioneValoreFinalePct": null,
+  "commissioneValoreFinaleIncludeSpedizione": true,
+  "quotaFissaPerOrdine": null,
+  "commissioneInternazionalePct": null,
+  "commissioneRegolamentarePct": null,
+
+  "costiFissiMensili": {
+    "abbonamentoNegozio": null,
+    "software": null,
+    "altro": null
+  },
+
+  "soglie": {
+    "_nota": "Le fissi tu, in base al tuo tempo e alla tua categoria. Vedi 05-pricing-margini.md sezione 3. Lasciate a null, il calcolatore non da' verdetti.",
+    "margineMinimoEuro": null,
+    "marginePctMinima": null
+  }
+}

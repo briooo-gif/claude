@@ -1,0 +1,52 @@
+{
+  "demo": true,
+  "_avvertenza": "Dati dimostrativi. I costi sono segnaposto e i campi di domanda sono null perche' NON rilevati. Sostituisci con i tuoi numeri reali (costi dal listino fornitore, domanda da Seller Hub -> Ricerche) e togli il flag demo.",
+  "prodotti": [
+    {
+      "sku": "DEMO-001",
+      "nome": "Esempio articolo leggero",
+      "categoria": "",
+      "fornitore": "",
+      "costoProdotto": 7.5,
+      "costoSpedizioneFornitore": 2.9,
+      "prezzoVendita": 24.9,
+      "spedizioneAddebitata": 0,
+      "tassoResoAtteso": 0.05,
+      "costoResoUnitario": 10.4,
+      "adRate": 0.03,
+      "internazionale": false,
+      "pesoKg": 0.4,
+      "domanda": {
+        "fonte": "",
+        "venduti30gg": null,
+        "venditori": null,
+        "prezzoMedio": null,
+        "rilevatoIl": ""
+      },
+      "note": "Esempio: sostituire con dati reali prima di qualsiasi decisione."
+    },
+    {
+      "sku": "DEMO-002",
+      "nome": "Esempio articolo a basso prezzo (mostra il peso della quota fissa)",
+      "categoria": "",
+      "fornitore": "",
+      "costoProdotto": 3.2,
+      "costoSpedizioneFornitore": 2.5,
+      "prezzoVendita": 8.9,
+      "spedizioneAddebitata": 2.9,
+      "tassoResoAtteso": 0.06,
+      "costoResoUnitario": 5.7,
+      "adRate": 0.04,
+      "internazionale": false,
+      "pesoKg": 0.15,
+      "domanda": {
+        "fonte": "",
+        "venduti30gg": null,
+        "venditori": null,
+        "prezzoMedio": null,
+        "rilevatoIl": ""
+      },
+      "note": "Esempio: su ordini piccoli la quota fissa per ordine e' spesso decisiva."
+    }
+  ]
+}
