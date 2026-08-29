@@ -12,6 +12,7 @@ Il manuale operativo. Ogni file è autonomo e pensato per essere usato durante i
 | `06-onboarding-creator.md` | I primi 30 giorni di un creator in agenzia | Talent manager |
 | `07-report-campagna.md` | Come si consegna un risultato | Account |
 | `08-metriche.md` | Definizioni condivise: cosa misuriamo e come | Tutti |
+| `09-growth-instagram-trial-reels.md` | Crescita Instagram: testare gli hook in trial prima di pubblicare | Talent manager, creator |
 
 ## I cinque principi
 
