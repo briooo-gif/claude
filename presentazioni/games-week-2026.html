@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Vetrina Influencer alla Milan Games Week 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12141B; --ink-2:#454B5A; --ink-3:#767D8D; --rule:#D8DCE4; --rule-2:#EDEFF3;
+  --paper:#FFFFFF; --tint:#F5F6F9;
+  --viola:#5B2FE0; --viola-tint:#EFEBFF;
+  --ciano:#0E7C93; --ciano-tint:#E2F2F5;
+  --ok:#0F6B4F; --ok-tint:#E4F2EC;
+  --warn:#8A5A05; --warn-tint:#FBF1DC;
+  --f-d:'Bricolage Grotesque',Helvetica,Arial,sans-serif;
+  --f-b:'Source Serif 4',Georgia,serif;
+  --f-m:'IBM Plex Mono',Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--tint);color:var(--ink);font-family:var(--f-b);font-size:10.6pt;line-height:1.58;-webkit-font-smoothing:antialiased;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sheet{width:210mm;min-height:297mm;background:var(--paper);margin:0 auto 8mm;padding:18mm 18mm 20mm;position:relative;box-shadow:0 8px 30px -12px rgba(0,0,0,.35)}
+h1,h2,h3,h4,.f-d{font-family:var(--f-d);letter-spacing:-.015em;margin:0}
+p{margin:0 0 .72em}
+strong{font-weight:600}
+ul,ol{margin:0 0 .8em;padding-left:1.1em}
+li{margin-bottom:.3em}
+
+/* ---------- copertina ---------- */
+.cover{background:#0D0E15;color:#F4F5F8;display:flex;flex-direction:column;justify-content:space-between;padding:22mm 18mm}
+.cover .mark{display:flex;align-items:center;gap:9px;font-family:var(--f-d);font-weight:700;font-size:12pt;letter-spacing:-.02em}
+.cover .dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,#8B5CF6,#22D3EE)}
+.cover h1{font-size:36pt;line-height:1.02;font-weight:700;margin:0 0 6mm;max-width:15ch}
+.cover h1 em{font-style:normal;background:linear-gradient(100deg,#A78BFA,#22D3EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cover .sub{font-size:12.5pt;color:#A9B0C0;max-width:44ch;margin:0}
+.cover .meta{display:flex;gap:0;border-top:1px solid #2A2D3A;padding-top:6mm}
+.cover .meta div{flex:1;border-right:1px solid #2A2D3A;padding-right:5mm}
+.cover .meta div:last-child{border-right:0}
+.cover .meta b{display:block;font-family:var(--f-d);font-size:13pt;font-weight:600;margin-bottom:1mm}
+.cover .meta span{font-family:var(--f-m);font-size:7.5pt;text-transform:uppercase;letter-spacing:.13em;color:#767D8D}
+.stamp{font-family:var(--f-m);font-size:7.5pt;letter-spacing:.15em;text-transform:uppercase;color:#767D8D;border:1px solid #2A2D3A;padding:2mm 4mm;align-self:flex-start;border-radius:2px}
+
+/* ---------- struttura pagina ---------- */
+.kicker{font-family:var(--f-m);font-size:7.5pt;text-transform:uppercase;letter-spacing:.16em;color:var(--viola);font-weight:600;display:block;margin-bottom:2.5mm}
+h2{font-size:19pt;font-weight:600;line-height:1.12;margin-bottom:3mm;text-wrap:balance}
+h3{font-size:11.5pt;font-weight:600;margin-bottom:1.5mm}
+.intro{font-size:11.4pt;color:var(--ink-2);max-width:62ch;margin-bottom:7mm}
+.rule{height:1px;background:var(--rule);margin:7mm 0}
+.foot{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font-family:var(--f-m);font-size:7pt;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);border-top:1px solid var(--rule-2);padding-top:3mm}
+
+/* ---------- blocchi ---------- */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.card{border:1px solid var(--rule);padding:5mm;background:var(--paper)}
+.card h3{font-size:11pt}
+.card p{font-size:9.8pt;color:var(--ink-2);margin:0}
+
+.numbers{display:flex;border:1px solid var(--rule);margin-bottom:6mm}
+.numbers div{flex:1;padding:4.5mm 4mm;border-right:1px solid var(--rule)}
+.numbers div:last-child{border-right:0}
+.numbers b{display:block;font-family:var(--f-d);font-size:18pt;font-weight:700;line-height:1;color:var(--viola);font-variant-numeric:tabular-nums}
+.numbers span{font-family:var(--f-m);font-size:7pt;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);display:block;margin-top:1.5mm}
+
+.goal{display:grid;grid-template-columns:auto 1fr auto;gap:5mm;align-items:baseline;border-bottom:1px solid var(--rule-2);padding:4mm 0}
+.goal:first-of-type{border-top:1px solid var(--rule);}
+.goal .g-n{font-family:var(--f-d);font-size:15pt;font-weight:700;color:var(--rule);line-height:1;width:9mm}
+.goal h3{margin-bottom:1mm}
+.goal p{font-size:9.8pt;color:var(--ink-2);margin:0}
+.goal .g-kpi{font-family:var(--f-m);font-size:8pt;color:var(--viola);background:var(--viola-tint);padding:1.5mm 3mm;white-space:nowrap;font-weight:500}
+
+.act{border:1px solid var(--rule);padding:5mm;margin-bottom:3.5mm}
+.act-head{display:flex;justify-content:space-between;align-items:baseline;gap:4mm;margin-bottom:2mm}
+.act h3{font-size:11.5pt}
+.act p{font-size:9.8pt;color:var(--ink-2);margin:0 0 2mm}
+.act p:last-child{margin-bottom:0}
+.act .why{font-size:9.3pt;color:var(--ink);border-left:2px solid var(--viola);padding-left:3mm;margin-top:2.5mm}
+.tag{font-family:var(--f-m);font-size:7pt;text-transform:uppercase;letter-spacing:.11em;font-weight:600;padding:1.2mm 2.6mm;white-space:nowrap;border-radius:2px}
+.tag.core{color:var(--viola);background:var(--viola-tint)}
+.tag.plus{color:var(--ciano);background:var(--ciano-tint)}
+.tag.opt{color:var(--ink-3);background:var(--tint)}
+
+table{width:100%;border-collapse:collapse;font-size:9.7pt}
+th{font-family:var(--f-m);font-size:7pt;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);text-align:left;padding:0 3mm 2.5mm 0;border-bottom:1px solid var(--rule);font-weight:600}
+td{padding:2.8mm 3mm 2.8mm 0;border-bottom:1px solid var(--rule-2);vertical-align:top;color:var(--ink-2)}
+td:first-child{color:var(--ink);font-weight:600;font-family:var(--f-b)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;padding-right:0;white-space:nowrap}
+tr.tot td{border-top:1.5px solid var(--ink);border-bottom:0;color:var(--ink);font-weight:600;padding-top:3mm}
+
+.flag{border:1px solid var(--warn);background:var(--warn-tint);padding:4mm 5mm;margin:5mm 0;font-size:9.7pt;color:#5C3D04}
+.flag b{font-family:var(--f-d);display:block;margin-bottom:1.5mm;color:#5C3D04}
+.flag p{margin:0}
+
+.tl{border-left:2px solid var(--rule);padding-left:6mm;margin-left:2mm}
+.tl-item{position:relative;padding-bottom:5mm}
+.tl-item::before{content:"";position:absolute;left:-7.1mm;top:2mm;width:8px;height:8px;border-radius:50%;background:var(--viola);border:2px solid var(--paper)}
+.tl-when{font-family:var(--f-m);font-size:7.5pt;text-transform:uppercase;letter-spacing:.12em;color:var(--viola);font-weight:600}
+.tl-item h3{font-size:10.8pt;margin:1mm 0 1mm}
+.tl-item p{font-size:9.6pt;color:var(--ink-2);margin:0}
+
+.risk{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule)}
+.risk > div{padding:4mm 5mm;border-bottom:1px solid var(--rule-2)}
+.risk > div:nth-child(odd){border-right:1px solid var(--rule-2)}
+.risk h3{font-size:10pt;margin-bottom:1.5mm}
+.risk p{font-size:9.4pt;color:var(--ink-2);margin:0}
+.risk .sev{font-family:var(--f-m);font-size:6.8pt;text-transform:uppercase;letter-spacing:.1em;color:var(--warn);display:block;margin-bottom:1mm;font-weight:600}
+
+.compact td{padding:2.1mm 3mm}
+.compact th{padding-bottom:2mm}
+.ask{border:1.5px solid var(--ink);padding:6mm}
+.ask ol{margin:0;padding-left:5mm;font-size:10.4pt}
+.ask li{margin-bottom:3mm}
+.ask li b{font-family:var(--f-d);font-weight:600}
+.ask li span{color:var(--ink-2);display:block;font-size:9.7pt}
+
+.src{font-size:8.6pt;color:var(--ink-3)}
+.src a{color:var(--ink-3)}
+.mono{font-family:var(--f-m);font-size:8.8pt}
+
+@page{size:A4;margin:0}
+@media print{
+  body{background:#fff}
+  /* Ogni foglio e alto esattamente una pagina A4: la paginazione naturale basta,
+     e le interruzioni forzate qui aggiungerebbero una pagina bianca. */
+  .sheet{box-shadow:none;margin:0;height:296mm;min-height:296mm;overflow:hidden;break-before:page;page-break-before:always}
+  .sheet:first-child{break-before:avoid;page-break-before:avoid}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 1. COPERTINA ============ -->
+<section class="sheet cover">
+  <div>
+    <div class="mark"><span class="dot"></span>Vetrina Influencer</div>
+  </div>
+  <div>
+    <span class="stamp">Piano operativo · documento interno</span>
+    <h1 style="margin-top:8mm">Tre giorni di diretta <em>dentro la fiera.</em></h1>
+    <p class="sub">Che cosa facciamo alla Milan Games Week &amp; Cartoomics 2026, quanto costa, quanto rientra e che cosa serve decidere adesso.</p>
+  </div>
+  <div class="meta">
+    <div><b>27–29 nov 2026</b><span>Fiera Milano, Rho</span></div>
+    <div><b>130.000+</b><span>visitatori nel 2025</span></div>
+    <div><b>88 giorni</b><span>da oggi all'apertura</span></div>
+    <div><b>31 ago 2026</b><span>versione del documento</span></div>
+  </div>
+</section>
+
+<!-- ============ 2. SINTESI ============ -->
+<section class="sheet">
+  <span class="kicker">In sintesi</span>
+  <h2>La proposta in dieci righe</h2>
+  <p class="intro">Se hai tempo solo per questa pagina, è tutto qui.</p>
+
+  <p>La Milan Games Week è l'unico momento dell'anno in cui <strong>pubblico, creator e brand del gaming stanno nello stesso posto per tre giorni</strong>. Centotrentamila persone, in larga parte la stessa fascia che guarda le live la sera.</p>
+
+  <p>La proposta è di andarci con uno <strong>stand che è letteralmente una vetrina</strong>: un set di streaming aperto, con i nostri creator in diretta a rotazione dalla mattina alla sera, tutti e tre i giorni. Chi passa non vede uno stand che parla di live streaming: vede il live streaming mentre succede. È il nostro nome, costruito in tre metri per otto.</p>
+
+  <p>Attorno al set girano tre motori: <strong>reclutare creator</strong> (casting aperto e audit gratuiti dei canali), <strong>agganciare brand</strong> (sono lì, in fiera, a pochi padiglioni di distanza, con il budget dell'anno prossimo ancora da assegnare) e <strong>produrre contenuto</strong> (una macchina di clip che trasforma tre giorni in tre mesi di materiale).</p>
+
+  <p>Lo stand non è un costo secco: <strong>si vende</strong>. Il naming del set, il prodotto in mano ai creator e i codici tracciati sono un pacchetto sponsor che può coprire una quota rilevante della spesa.</p>
+
+  <div class="rule"></div>
+
+  <span class="kicker">Che cosa chiedo oggi</span>
+  <div class="ask">
+    <ol>
+      <li><b>Un sì o un no allo stand, entro sette giorni.</b><span>Lo spazio in fiera si esaurisce e il prezzo sale avvicinandosi alla data. Ogni settimana di attesa riduce le opzioni.</span></li>
+      <li><b>Un tetto di budget, anche largo.</b><span>Tre scenari da 4.000 a 70.000 €. Mi basta sapere in quale fascia ragioniamo per chiedere i preventivi giusti.</span></li>
+      <li><b>Chi è il responsabile del progetto.</b><span>Serve una persona sola che decide, altrimenti a novembre litighiamo sul palinsesto.</span></li>
+    </ol>
+  </div>
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 2</span></div>
+</section>
+
+<!-- ============ 3. PERCHÉ ============ -->
+<section class="sheet">
+  <span class="kicker">Il ragionamento</span>
+  <h2>Perché proprio questo evento</h2>
+  <p class="intro">Non ci andiamo perché è la fiera del gaming. Ci andiamo perché è l'unico posto dove le tre persone che ci servono si incontrano da sole.</p>
+
+  <div class="numbers">
+    <div><b>130.000</b><span>visitatori 2025</span></div>
+    <div><b>3</b><span>giorni consecutivi</span></div>
+    <div><b>4</b><span>padiglioni occupati</span></div>
+    <div><b>1</b><span>volta all'anno</span></div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>C'è il nostro pubblico</h3>
+      <p>La fascia che riempie i padiglioni è la stessa che guarda le dirette: adolescenti e giovani adulti, appassionati, abituati a stare davanti a uno schermo con la chat aperta. Non dobbiamo spiegare cos'è una live: la guardano già.</p>
+    </div>
+    <div class="card">
+      <h3>Ci sono i creator</h3>
+      <p>Chi fa live in Italia alla Games Week ci va, da espositore o da visitatore. È la settimana dell'anno in cui possiamo incontrare in tre giorni più talenti di quanti ne contatteremmo in sei mesi via messaggio.</p>
+    </div>
+    <div class="card">
+      <h3>Ci sono i brand</h3>
+      <p>Publisher, hardware, energy drink, telco, food: gli stessi a cui vendiamo le attivazioni sono lì con i loro responsabili marketing. In fiera si parla con chi decide, non con la casella <span class="mono">info@</span>.</p>
+    </div>
+    <div class="card">
+      <h3>È il momento giusto dell'anno</h3>
+      <p>Fine novembre è quando i brand chiudono i budget dell'anno successivo. Una conversazione in fiera arriva mentre il piano si sta scrivendo, non dopo.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <h3 style="margin-bottom:2mm">La cosa che nessun concorrente sta facendo</h3>
+  <p>Le agenzie di talent in fiera ci vanno per accompagnare i creator sullo stand di qualcun altro. Noi ci andremmo con <strong>uno spazio nostro che produce contenuto dal vivo</strong>. Non è una differenza di stile: è la differenza fra essere un fornitore e essere un media.</p>
+
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 3</span></div>
+</section>
+
+<!-- ============ 4. OBIETTIVI ============ -->
+<section class="sheet">
+  <span class="kicker">Obiettivi</span>
+  <h2>Tre risultati, tutti misurabili</h2>
+  <p class="intro">Non «farsi vedere». Se a gennaio non possiamo mettere un numero accanto a ognuno di questi, la fiera è stata una spesa e non un investimento.</p>
+
+  <div class="goal">
+    <span class="g-n">1</span>
+    <div>
+      <h3>Riempire il roster</h3>
+      <p>Uscire dalla fiera con una lista di creator che vogliono firmare, non con biglietti da visita. Il casting aperto e l'audit gratuito del canale sono l'amo: diamo valore prima di chiedere la firma.</p>
+    </div>
+    <span class="g-kpi">30 candidature · 6 firme</span>
+  </div>
+
+  <div class="goal">
+    <span class="g-n">2</span>
+    <div>
+      <h3>Aprire trattative con i brand</h3>
+      <p>Ogni brand presente in fiera è un potenziale cliente già in loco. L'obiettivo non è chiudere lì: è uscire con incontri fissati e un numero sul tavolo.</p>
+    </div>
+    <span class="g-kpi">25 incontri · 8 proposte</span>
+  </div>
+
+  <div class="goal">
+    <span class="g-n">3</span>
+    <div>
+      <h3>Produrre contenuto che dura</h3>
+      <p>Tre giorni di diretta e clip diventano il materiale con cui ci presentiamo per i mesi successivi: la prova che sappiamo produrre, non solo rappresentare.</p>
+    </div>
+    <span class="g-kpi">24h live · 150 clip</span>
+  </div>
+
+  <div class="flag">
+    <b>Da dove vengono questi numeri</b>
+    <p>Sono obiettivi di lavoro che ho fissato io sulla base della durata dell'evento e delle ore di presidio previste, non stime ricavate da dati storici: è la nostra prima edizione e uno storico non ce l'abbiamo. Servono per avere un metro di giudizio a gennaio. Se al capo o all'investitore sembrano alti o bassi, si discutono adesso, non dopo.</p>
+  </div>
+
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 4</span></div>
+</section>
+
+<!-- ============ ATTIVAZIONI: IL CUORE ============ -->
+<section class="sheet">
+  <span class="kicker">Le attivazioni · 1 di 3</span>
+  <h2>Le tre cose senza le quali non ci andiamo</h2>
+  <p class="intro">Se una di queste tre cade, il progetto non sta in piedi e conviene ripiegare sulla presenza leggera. Tutto il resto è aggiunta.</p>
+
+  <div class="act">
+    <div class="act-head"><h3>Lo stand-studio: la vetrina, dal vivo</h3><span class="tag core">Il cuore</span></div>
+    <p>Uno spazio aperto sui quattro lati con dentro un vero set di streaming: due postazioni, luci, audio, e uno schermo grande rivolto al corridoio che mostra la diretta e la chat che scorre. Il pubblico vede insieme il creator e quello che vede chi è a casa.</p>
+    <p class="why">È il nome dell'agenzia reso oggetto fisico. Chi passa capisce cosa facciamo in tre secondi, senza che nessuno gli parli.</p>
+  </div>
+  <div class="act">
+    <div class="act-head"><h3>Palinsesto continuo, tre giorni</h3><span class="tag core">Il cuore</span></div>
+    <p>Quattro-sei creator che si alternano in fasce fisse dall'apertura alla chiusura, annunciate una settimana prima sui loro canali. Chi li segue da casa sa a che ora sono in onda; chi è in fiera sa a che ora venire allo stand.</p>
+    <p class="why">Trasforma il pubblico online dei creator in coda fisica davanti allo stand, e la coda fisica in spettacolo per chi guarda da casa. Si alimentano a vicenda.</p>
+  </div>
+  <div class="act">
+    <div class="act-head"><h3>Casting aperto e audit gratuito del canale</h3><span class="tag core">Il cuore</span></div>
+    <p>Fasce dedicate in cui un creator emergente si siede con noi per dieci minuti: guardiamo insieme i suoi numeri e gli diciamo con franchezza cosa non funziona e cosa proveremmo a cambiare. Gratis, senza obbligo di firmare.</p>
+    <p class="why">È il modo più veloce di costruire un roster e il più onesto: un talento sceglie l'agenzia che gli è stata utile prima ancora di prenderlo.</p>
+  </div>
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 5</span></div>
+</section>
+
+<!-- ============ ATTIVAZIONI: SE C'È BUDGET ============ -->
+<section class="sheet">
+  <span class="kicker">Le attivazioni · 2 di 3</span>
+  <h2>Quello che aggiungiamo se il budget tiene</h2>
+  <p class="intro">Non sono decorazioni: sono le cose che trasformano una presenza in fiera in trattative aperte e in materiale da usare per mesi.</p>
+
+  <div class="act">
+    <div class="act-head"><h3>Il muro dei numeri</h3><span class="tag plus">Se c'è budget</span></div>
+    <p>Uno schermo verticale allo stand che mostra in tempo reale quanta gente ci sta guardando in quel momento, sommando tutte le piattaforme, e quante persone abbiamo raggiunto da inizio fiera.</p>
+    <p class="why">È l'argomento di vendita più forte che possiamo avere davanti a un responsabile marketing che passa: il numero cresce mentre lo guarda.</p>
+  </div>
+  <div class="act">
+    <div class="act-head"><h3>Speed date creator × brand</h3><span class="tag plus">Se c'è budget</span></div>
+    <p>Slot da venti minuti, prenotati nelle settimane prima, in cui un brand presente in fiera si siede con due o tre nostri creator scelti sul suo target. Non una presentazione: una conversazione con un'idea di attivazione già pronta.</p>
+    <p class="why">Accorcia di mesi il ciclo di vendita. Il brand vede la persona, non un documento.</p>
+  </div>
+  <div class="act">
+    <div class="act-head"><h3>Macchina di clip in loco</h3><span class="tag plus">Se c'è budget</span></div>
+    <p>Un montatore in postazione che taglia i momenti migliori e li pubblica entro un'ora, sui canali dei creator e su quelli dell'agenzia, mentre la fiera è ancora aperta.</p>
+    <p class="why">Tre giorni di presenza diventano tre mesi di materiale, e sono la dimostrazione pratica del servizio di clipping che vendiamo ai brand.</p>
+  </div>
+  <div class="act">
+    <div class="act-head"><h3>Diretta di chiusura, tutti insieme</h3><span class="tag opt">Opzionale</span></div>
+    <p>L'ultima ora dell'ultimo giorno, tutti i creator sullo stesso set contemporaneamente, con i numeri dei tre giorni proiettati alle spalle.</p>
+    <p class="why">È il contenuto migliore dell'intera fiera e il momento perfetto per annunciare chi è entrato in agenzia.</p>
+  </div>
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 6</span></div>
+</section>
+
+<!-- ============ ATTIVAZIONI OPZIONALI + MODELLO ============ -->
+<section class="sheet">
+  <span class="kicker">Le attivazioni · 3 di 3</span>
+  <h2>Le idee in seconda fila</h2>
+  <p class="intro">Buone, ma non indispensabili. Si valutano a budget chiuso, quando sappiamo cosa avanza.</p>
+
+  <div class="act">
+    <div class="act-head"><h3>Un talk sul palco della fiera</h3><span class="tag opt">Opzionale</span></div>
+    <p>Proporsi agli organizzatori con un intervento dal titolo scomodo: quanto guadagna davvero chi fa live in Italia. Numeri veri, fasce di reddito reali, cosa serve per camparci. Nessuno lo racconta con onestà.</p>
+    <p class="why">Ci posiziona come quelli che dicono le cose come stanno. Vale più di qualsiasi slogan sullo stand, e attira i creator giusti.</p>
+  </div>
+  <div class="act">
+    <div class="act-head"><h3>Meet &amp; greet dei nostri creator</h3><span class="tag opt">Opzionale</span></div>
+    <p>Un'ora al giorno per creator, con fila gestita e foto, da coordinare con le aree che la fiera dedica già agli incontri con il pubblico.</p>
+    <p class="why">Porta gente allo stand negli orari morti e regala ai creator una giornata che ricordano. Anche questo è talent management.</p>
+  </div>
+  <div class="act">
+    <div class="act-head"><h3>Gadget con QR</h3><span class="tag opt">Opzionale</span></div>
+    <p>Una cosa piccola e utile che la gente si mette in tasca, con due QR: uno porta al modulo per i creator che vogliono candidarsi, l'altro alla vetrina per i brand.</p>
+    <p class="why">Costa poco e continua a lavorare per settimane dopo la fiera.</p>
+  </div>
+
+  <div class="rule"></div>
+
+  <span class="kicker">Il modello</span>
+  <h2 style="font-size:15pt">Lo stand è anche un prodotto da vendere</h2>
+  <p>Prima ancora di aprire, lo spazio si può vendere a un brand come pacchetto: il naming del set, il prodotto in mano ai creator per tre giorni, un codice tracciato con cui misurare le vendite generate, e tutte le clip prodotte. Un brand del settore compra volentieri ventiquattro ore di diretta continua a un costo per contatto che il suo advertising non regge.</p>
+  <p><strong>Un solo sponsor principale può coprire una quota importante dello scenario intermedio; due lo coprono quasi del tutto.</strong> È la trattativa più urgente da aprire, perché va chiusa prima di firmare per lo spazio.</p>
+
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 7</span></div>
+</section>
+
+<!-- ============ BUDGET A+B ============ -->
+<section class="sheet compact">
+  <span class="kicker">Soldi · 1 di 2</span>
+  <h2 style="margin-bottom:5mm">Tre scenari, dal minimo al pieno</h2>
+
+  <div class="flag" style="margin-top:0">
+    <b>Leggi prima questo</b>
+    <p>Sono <strong>stime interne di lavoro, non preventivi</strong>. Il listino di Fiera Milano non risulta pubblico e <strong>il costo dello spazio muove tutte le altre voci</strong>: va richiesto agli organizzatori come primissima cosa. Fino ad allora, ogni totale è un ordine di grandezza.</p>
+  </div>
+
+  <h3 style="margin-bottom:2mm">Scenario A · Presenza leggera</h3>
+  <p style="font-size:9.8pt;color:var(--ink-2)">Niente stand. Andiamo come visitatori con due creator, facciamo incontri, giriamo contenuti in giro per i padiglioni. Serve a esserci senza esporsi.</p>
+  <table style="margin-bottom:7mm">
+    <tr><th>Voce</th><th>Note</th><th class="n">Stima</th></tr>
+    <tr><td>Ingressi e accrediti</td><td>4 persone, 3 giorni</td><td class="n">300 – 600 €</td></tr>
+    <tr><td>Compensi creator</td><td>2 creator, presenza e contenuti</td><td class="n">1.500 – 3.000 €</td></tr>
+    <tr><td>Riprese e montaggio</td><td>1 operatore, attrezzatura leggera</td><td class="n">1.200 – 2.500 €</td></tr>
+    <tr><td>Viaggi e pasti</td><td>—</td><td class="n">600 – 1.200 €</td></tr>
+    <tr class="tot"><td>Totale</td><td>Nessun ritorno diretto atteso</td><td class="n">3.600 – 7.300 €</td></tr>
+  </table>
+
+  <h3 style="margin-bottom:2mm">Scenario B · Stand-studio compatto <span class="tag core" style="margin-left:2mm">consigliato</span></h3>
+  <p style="font-size:9.8pt;color:var(--ink-2)">Circa 24 m², set di streaming funzionante, palinsesto pieno, casting aperto. Il progetto di questo documento, nella versione essenziale.</p>
+  <table>
+    <tr><th>Voce</th><th>Note</th><th class="n">Stima</th></tr>
+    <tr><td>Spazio espositivo</td><td><strong>Da confermare con Fiera Milano</strong></td><td class="n">5.000 – 11.000 €</td></tr>
+    <tr><td>Allestimento</td><td>Struttura, grafica, arredi, montaggio</td><td class="n">6.000 – 12.000 €</td></tr>
+    <tr><td>Connessione dedicata</td><td>Banda garantita per la diretta</td><td class="n">600 – 2.000 €</td></tr>
+    <tr><td>Regia e tecnica</td><td>Luci, audio, encoder, tecnico 3 giorni</td><td class="n">3.500 – 7.000 €</td></tr>
+    <tr><td>Compensi creator</td><td>4–6 creator in rotazione</td><td class="n">3.000 – 7.000 €</td></tr>
+    <tr><td>Clipping in loco</td><td>1 montatore, 3 giorni</td><td class="n">1.500 – 3.000 €</td></tr>
+    <tr><td>Personale stand</td><td>2 persone, accoglienza e casting</td><td class="n">1.500 – 3.000 €</td></tr>
+    <tr><td>Viaggi, alloggi, materiali</td><td>—</td><td class="n">1.500 – 3.500 €</td></tr>
+    <tr class="tot"><td>Totale</td><td>Al lordo dell'eventuale sponsor</td><td class="n">22.600 – 48.500 €</td></tr>
+  </table>
+
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 8</span></div>
+</section>
+
+<!-- ============ BUDGET C ============ -->
+<section class="sheet">
+  <span class="kicker">Soldi · 2 di 2</span>
+  <h2>Lo scenario grande, e quando ha senso</h2>
+  <p class="intro">Lo metto sul tavolo per completezza, ma con una condizione precisa attaccata.</p>
+
+  <h3 style="margin-bottom:2mm">Scenario C · Presenza da protagonista</h3>
+  <p style="font-size:9.8pt;color:var(--ink-2)">Spazio doppio, secondo set, area meet &amp; greet gestita, talk sul palco, produzione più ricca.</p>
+  <table style="margin-bottom:7mm">
+    <tr><th>Voce</th><th>Note</th><th class="n">Stima</th></tr>
+    <tr><td>Tutto lo scenario B</td><td>Con spazio e allestimento raddoppiati</td><td class="n">38.000 – 65.000 €</td></tr>
+    <tr><td>Secondo set e area incontri</td><td>Gestione fila, sicurezza</td><td class="n">6.000 – 12.000 €</td></tr>
+    <tr><td>Produzione contenuti extra</td><td>Seconda troupe, fotografo</td><td class="n">4.000 – 8.000 €</td></tr>
+    <tr class="tot"><td>Totale</td><td>Solo con sponsor gia firmati</td><td class="n">48.000 – 85.000 €</td></tr>
+  </table>
+
+  <div class="flag">
+    <b>La condizione</b>
+    <p>Lo scenario C si apre <strong>solo se almeno due sponsor hanno firmato entro il 20 ottobre</strong>. Senza, si resta su B. Senza nemmeno uno sponsor, si scende ad A. Questa regola va accettata adesso: a metà novembre, con lo spazio già pagato, non si torna più indietro.</p>
+  </div>
+
+  <div class="rule"></div>
+
+  <h3 style="margin-bottom:2mm">Cosa cambia se lo sponsor firma</h3>
+  <table>
+    <tr><th>Situazione al 20 ottobre</th><th>Scenario</th><th class="n">Esborso netto stimato</th></tr>
+    <tr><td>Nessuno sponsor</td><td>A — presenza leggera</td><td class="n">3.600 – 7.300 €</td></tr>
+    <tr><td>Uno sponsor principale</td><td>B — stand-studio</td><td class="n">10.000 – 30.000 €</td></tr>
+    <tr><td>Due o più sponsor</td><td>C — protagonista</td><td class="n">15.000 – 45.000 €</td></tr>
+  </table>
+  <p class="src" style="margin-top:3mm">L'esborso netto dipende da quanto vale il pacchetto sponsor, che oggi non è ancora stato quotato: è la prima cosa da mettere a prezzo, con lo stesso metodo che applichiamo alle attivazioni.</p>
+
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 9</span></div>
+</section>
+
+<!-- ============ 7. CALENDARIO ============ -->
+<section class="sheet">
+  <span class="kicker">Tempi</span>
+  <h2>Ottantotto giorni, in ordine</h2>
+  <p class="intro">Le prime due caselle sono quelle che contano: se slittano quelle, slitta tutto il resto e a novembre arriviamo di corsa.</p>
+
+  <div class="tl">
+    <div class="tl-item">
+      <span class="tl-when">Entro il 7 settembre · questa settimana</span>
+      <h3>Chiedere spazio e listino a Fiera Milano</h3>
+      <p>La telefonata che sblocca ogni altra decisione. Serve sapere quanto costa il metro quadro, quali padiglioni sono ancora liberi e cosa è incluso in termini di corrente e connessione.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-when">Entro il 20 settembre</span>
+      <h3>Aprire la caccia allo sponsor dello stand</h3>
+      <p>Lista di dodici brand del settore, proposta di sponsorizzazione, primi contatti. Va chiusa prima di impegnarsi sullo spazio: cambia completamente quanto possiamo permetterci.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-when">Entro il 30 settembre</span>
+      <h3>Decisione finale e firma dello spazio</h3>
+      <p>Scenario scelto, budget approvato, contratto con la fiera. Da qui in poi non si torna indietro.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-when">Ottobre</span>
+      <h3>Progetto dello stand e blocco dei creator</h3>
+      <p>Disegno dell'allestimento, preventivi di montaggio, contratti con i creator e date bloccate in calendario. In parallelo: fissare gli incontri con i brand che saranno in fiera.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-when">Prime due settimane di novembre</span>
+      <h3>Palinsesto, prove tecniche, comunicazione</h3>
+      <p>Fasce orarie definite e annunciate, prova generale del set completo fuori dalla fiera, apertura delle candidature al casting, annuncio sui canali dei creator.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-when">26 novembre</span>
+      <h3>Montaggio e prova in loco</h3>
+      <p>Giornata piena. La connessione va testata sul posto: è il punto dove le dirette dalle fiere falliscono.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-when">27–29 novembre</span>
+      <h3>Evento</h3>
+      <p>Palinsesto, casting, incontri, clip. Un punto di controllo ogni sera per correggere il giorno dopo.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-when">Entro il 6 dicembre</span>
+      <h3>Report e follow-up</h3>
+      <p>Numeri reali contro obiettivi, ricontatto di tutti i creator e di tutti i brand incontrati entro una settimana. È qui che la fiera diventa fatturato o resta una gita.</p>
+    </div>
+  </div>
+
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 10</span></div>
+</section>
+
+<!-- ============ 8. RISCHI ============ -->
+<section class="sheet">
+  <span class="kicker">Rischi</span>
+  <h2>Cosa può andare storto</h2>
+  <p class="intro">Elencati adesso, così nessuno può dire che non lo sapevamo.</p>
+
+  <div class="risk">
+    <div>
+      <span class="sev">Alto · tecnico</span>
+      <h3>La connessione della fiera non regge</h3>
+      <p>È il modo più comune di fallire una diretta da un padiglione: rete condivisa con decine di migliaia di persone. Va comprata una banda dedicata e garantita per contratto, e va testata il giorno prima. Piano di riserva: due schede dati su operatori diversi.</p>
+    </div>
+    <div>
+      <span class="sev">Alto · economico</span>
+      <h3>Nessuno sponsor firma</h3>
+      <p>Se a fine ottobre non c'è nessuno sponsor, lo scenario B resta interamente a nostro carico. Regola: se al 20 ottobre non c'è almeno una firma, si scende allo scenario A senza discussioni.</p>
+    </div>
+    <div>
+      <span class="sev">Medio · organizzativo</span>
+      <h3>Lo spazio buono è già finito</h3>
+      <p>A tre mesi dall'evento le posizioni migliori sono spesso assegnate. Uno stand in un angolo morto vale metà. Se restano solo posizioni deboli, meglio lo scenario A.</p>
+    </div>
+    <div>
+      <span class="sev">Medio · roster</span>
+      <h3>I creator non ci sono ancora</h3>
+      <p>Il roster oggi non è chiuso. Senza almeno quattro creator confermati e con un pubblico proprio, lo stand-studio non ha chi ci va dentro. È la condizione che va verificata per prima.</p>
+    </div>
+    <div>
+      <span class="sev">Medio · umano</span>
+      <h3>Tre giorni sono lunghi</h3>
+      <p>Stare in diretta otto ore al giorno in un padiglione rumoroso sfianca. Turni brevi, una stanza di decompressione, nessun creator per più di quattro ore al giorno. Un talento bruciato costa più della fiera.</p>
+    </div>
+    <div>
+      <span class="sev">Basso · reputazionale</span>
+      <h3>Stand vuoto nelle ore morte</h3>
+      <p>Un set spento in fiera comunica il contrario di quello che vogliamo dire. Meglio meno ore ma sempre acceso: il palinsesto va costruito sulle ore vere di presidio, non su quelle desiderate.</p>
+    </div>
+  </div>
+
+  <div class="foot"><span>Vetrina Influencer</span><span>Games Week 2026 · pag. 11</span></div>
+</section>
+
+<!-- ============ 9. CHIUSURA ============ -->
+<section class="sheet">
+  <span class="kicker">Per chiudere</span>
+  <h2>Le tre decisioni di oggi</h2>
+  <p class="intro">Tutto il resto lo porto avanti io. Queste tre cose no.</p>
+
+  <div class="ask" style="margin-bottom:8mm">
+    <ol>
+      <li><b>Andiamo o non andiamo</b><span>Se la risposta è sì, domani chiamo Fiera Milano per spazio e listino. Ogni settimana persa è una posizione in meno tra cui scegliere.</span></li>
+      <li><b>In quale fascia di budget ragioniamo</b><span>A, B o C. Non serve la cifra esatta: serve sapere se chiedo preventivi per uno stand da 24 m² o per quattro pass d'ingresso.</span></li>
+      <li><b>Chi decide, quando io non ci sono</b><span>Una persona sola con l'ultima parola su palinsesto, spese e creator. Con tre teste, a novembre non parte niente.</span></li>
+    </ol>
+  </div>
+
+  <div class="rule"></div>
+
+  <h3 style="margin-bottom:2mm">Il calcolo, in una riga</h3>
+  <p>Lo scenario B costa quanto due o tre campagne che vendiamo in un anno. In cambio: ventiquattro ore di diretta davanti a un pubblico che non ci conosce, una lista di creator da firmare, venticinque conversazioni con brand che oggi non ci rispondono al telefono, e il materiale con cui ci presenteremo per tutto il primo semestre.</p>
+  <p><strong>Se anche solo due dei brand incontrati diventano clienti, la fiera è pagata.</strong></p>
+
+  <div class="rule"></div>
+
+  <span class="kicker">Note e fonti</span>
+  <p class="src">Date, sede e affluenza dell'evento sono verificate: Milan Games Week &amp; Cartoomics 2026 si tiene dal 27 al 29 novembre 2026 a Fiera Milano (Rho); l'edizione 2025 ha chiuso con oltre 130.000 visitatori. Fonti: <a href="https://www.milangamesweek.it/en/">milangamesweek.it</a>, <a href="https://www.ansa.it/lombardia/notizie/2025/12/03/milan-games-week-cartoomics-da-record-130mila-visitatori_3d50cb62-dfe1-46c3-8054-1a7ee9b2873b.html">ANSA</a>, <a href="https://www.touchpoint.news/2025/12/03/milan-games-week-cartoomics-2025-chiude-da-record-e-annuncia-le-date-del-2026/">Touchpoint News</a>.</p>
+  <p class="src">Tutti gli importi sono <strong>stime interne di lavoro</strong>, non preventivi: nessun fornitore è stato ancora contattato e il listino degli spazi espositivi non è pubblico. Gli obiettivi numerici sono traguardi fissati internamente, non proiezioni basate su uno storico, che per la prima edizione non esiste.</p>
+  <p class="src">Il documento non contiene consulenza legale o fiscale. Contratti con fiera, fornitori, creator e sponsor vanno validati da un professionista abilitato prima della firma.</p>
+
+  <div class="foot"><span>Vetrina Influencer · documento interno</span><span>Games Week 2026 · pag. 12</span></div>
+</section>
+
+</body>
+</html>
