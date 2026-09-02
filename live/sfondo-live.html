@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Sfondo live 9:16 — Vetrina Influencer</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0;background:#000;overflow:hidden}
+  canvas{display:block;width:1080px;height:1920px}
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/* Sfondo animato 9:16 per le dirette.
+   Loop perfetto: ogni movimento e funzione di t = frame/TOTALE, con periodo 1.
+   Tema chiaro ("etereo") o scuro, via ?tema=chiaro|scuro                     */
+
+const W = 1080, H = 1920, TOTALE = 300;   // 10 secondi a 30 fps
+const c = document.getElementById('c');
+const x = c.getContext('2d');
+
+const tema = new URLSearchParams(location.search).get('tema') || 'chiaro';
+
+const T = tema === 'scuro' ? {
+  fondo1:'#0A0A0F', fondo2:'#15121F', fondo3:'#0A0A0F',
+  pannello:'rgba(139,92,246,0.13)', pannello2:'rgba(34,211,238,0.10)',
+  velo:'rgba(255,255,255,0.055)',
+  testo:'#F4F5F8', testoSoft:'rgba(244,245,248,0.55)',
+  vignetta:'rgba(0,0,0,0.55)', grana:26
+} : {
+  fondo1:'#FFFFFF', fondo2:'#F2F3F8', fondo3:'#EAEBF2',
+  pannello:'rgba(91,47,224,0.055)', pannello2:'rgba(14,124,147,0.045)',
+  velo:'rgba(255,255,255,0.65)',
+  testo:'#14161C', testoSoft:'rgba(20,22,28,0.45)',
+  vignetta:'rgba(120,125,145,0.16)', grana:14
+};
+
+const TAU = Math.PI * 2;
+const ondula = (t, giri, fase) => Math.sin(TAU * (t * giri + fase));
+
+/* pannelli verticali: richiamo ai quattro totem dello stand */
+const PANNELLI = [
+  { base:0.04, largo:150, giri:1, fase:0.00, alt:0.62, off:0.16 },
+  { base:0.26, largo:230, giri:1, fase:0.35, alt:0.78, off:0.05 },
+  { base:0.47, largo:120, giri:1, fase:0.62, alt:0.55, off:0.30 },
+  { base:0.68, largo:265, giri:1, fase:0.18, alt:0.85, off:0.02 },
+  { base:0.88, largo:175, giri:1, fase:0.80, alt:0.68, off:0.20 }
+];
+
+function sfondo() {
+  const g = x.createLinearGradient(0, 0, W * 0.45, H);
+  g.addColorStop(0, T.fondo1);
+  g.addColorStop(0.52, T.fondo2);
+  g.addColorStop(1, T.fondo3);
+  x.fillStyle = g;
+  x.fillRect(0, 0, W, H);
+}
+
+function pannelli(t) {
+  PANNELLI.forEach((p, i) => {
+    // scorrimento orizzontale: un giro completo per loop, quindi cucitura invisibile
+    const span = W + 620;
+    const px = ((p.base + t * p.giri) % 1) * span - 310;
+    const opac = 0.55 + 0.45 * ondula(t, 2, p.fase);
+    const alt = H * p.alt;
+    const py = H * p.off + ondula(t, 1, p.fase + 0.25) * 40;
+
+    const g = x.createLinearGradient(px, 0, px + p.largo, 0);
+    const col = i % 2 ? T.pannello2 : T.pannello;
+    g.addColorStop(0, 'rgba(0,0,0,0)');
+    g.addColorStop(0.5, col);
+    g.addColorStop(1, 'rgba(0,0,0,0)');
+    x.globalAlpha = opac;
+    x.fillStyle = g;
+    x.fillRect(px, py, p.largo, alt);
+    x.globalAlpha = 1;
+  });
+}
+
+/* riflesso: una lama di luce diagonale che attraversa il vetro, una volta per loop */
+function riflesso(t) {
+  const avanz = -0.45 + t * 1.9;
+  const cx = avanz * W;
+  const largo = 340;
+  x.save();
+  x.translate(cx, 0);
+  x.rotate(-0.28);
+  const g = x.createLinearGradient(-largo, 0, largo, 0);
+  g.addColorStop(0, 'rgba(255,255,255,0)');
+  g.addColorStop(0.5, T.velo);
+  g.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = g;
+  x.fillRect(-largo, -H, largo * 2, H * 3);
+  x.restore();
+}
+
+function vignetta() {
+  const g = x.createRadialGradient(W / 2, H * 0.42, H * 0.18, W / 2, H * 0.5, H * 0.78);
+  g.addColorStop(0, 'rgba(0,0,0,0)');
+  g.addColorStop(1, T.vignetta);
+  x.fillStyle = g;
+  x.fillRect(0, 0, W, H);
+}
+
+/* marchio: pallino a gradiente + logotipo su due righe */
+function marchio(t) {
+  const cx = W / 2, cy = 360;
+
+  // pallino che respira
+  const r = 13 + 1.6 * ondula(t, 1, 0);
+  const gd = x.createLinearGradient(cx - r, cy - 116 - r, cx + r, cy - 116 + r);
+  gd.addColorStop(0, '#8B5CF6');
+  gd.addColorStop(1, '#22D3EE');
+  x.beginPath();
+  x.arc(cx, cy - 116, r, 0, TAU);
+  x.fillStyle = gd;
+  x.fill();
+
+  // alone del pallino
+  const ga = x.createRadialGradient(cx, cy - 116, 0, cx, cy - 116, 66);
+  ga.addColorStop(0, 'rgba(139,92,246,' + (0.24 + 0.12 * ondula(t, 1, 0)) + ')');
+  ga.addColorStop(1, 'rgba(139,92,246,0)');
+  x.fillStyle = ga;
+  x.beginPath();
+  x.arc(cx, cy - 116, 66, 0, TAU);
+  x.fill();
+
+  x.textAlign = 'center';
+  x.textBaseline = 'middle';
+
+  x.font = '700 92px "Space Grotesk", sans-serif';
+  x.letterSpacing = '10px';
+  x.fillStyle = T.testo;
+  x.fillText('VETRINA', cx, cy);
+
+  x.font = '500 52px "Space Grotesk", sans-serif';
+  x.letterSpacing = '26px';
+  x.fillStyle = T.testoSoft;
+  x.fillText('INFLUENCER', cx + 13, cy + 78);
+  x.letterSpacing = '0px';
+
+  // lama di luce che passa sulle lettere una volta per loop
+  const p = (t * 1.0) % 1;
+  if (p > 0.08 && p < 0.52) {
+    const q = (p - 0.08) / 0.44;
+    const lx = -300 + q * (W + 600);
+    x.save();
+    x.beginPath();
+    x.rect(0, cy - 80, W, 200);
+    x.clip();
+    const g = x.createLinearGradient(lx - 170, 0, lx + 170, 0);
+    g.addColorStop(0, 'rgba(255,255,255,0)');
+    g.addColorStop(0.5, tema === 'scuro' ? 'rgba(255,255,255,0.30)' : 'rgba(255,255,255,0.85)');
+    g.addColorStop(1, 'rgba(255,255,255,0)');
+    x.globalCompositeOperation = tema === 'scuro' ? 'overlay' : 'soft-light';
+    x.fillStyle = g;
+    x.fillRect(lx - 170, cy - 80, 340, 200);
+    x.restore();
+  }
+}
+
+/* grana leggera: toglie l'aria di grafica digitale piatta */
+let granaCache = null;
+function grana() {
+  if (!granaCache) {
+    granaCache = [];
+    for (let k = 0; k < 6; k++) {
+      const off = document.createElement('canvas');
+      off.width = 270; off.height = 480;
+      const oc = off.getContext('2d');
+      const img = oc.createImageData(270, 480);
+      for (let i = 0; i < img.data.length; i += 4) {
+        const v = 128 + (Math.random() - 0.5) * T.grana * 2;
+        img.data[i] = img.data[i + 1] = img.data[i + 2] = v;
+        img.data[i + 3] = 255;
+      }
+      oc.putImageData(img, 0, 0);
+      granaCache.push(off);
+    }
+  }
+  x.globalAlpha = 0.5;
+  x.globalCompositeOperation = 'overlay';
+  x.imageSmoothingEnabled = true;
+  x.drawImage(granaCache[window.__frame % 6], 0, 0, W, H);
+  x.globalCompositeOperation = 'source-over';
+  x.globalAlpha = 1;
+}
+
+function disegna(frame) {
+  window.__frame = frame;
+  const t = frame / TOTALE;
+  x.globalCompositeOperation = 'source-over';
+  x.globalAlpha = 1;
+  sfondo();
+  pannelli(t);
+  riflesso(t);
+  vignetta();
+  marchio(t);
+  grana();
+}
+window.disegna = disegna;
+window.TOTALE = TOTALE;
+
+// anteprima animata quando si apre il file a mano
+let f = 0;
+function ciclo() { disegna(f++ % TOTALE); window.__raf = requestAnimationFrame(ciclo); }
+if (!location.search.includes('statico')) ciclo();
+else disegna(0);
+</script>
+</body>
+</html>
