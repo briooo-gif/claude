@@ -33,7 +33,7 @@ Se cambi le tariffe in `data/creators.json`, **ricontrolla che il CPM risultante
 
 ## Skill disponibili
 
-`.claude/skills/`: `agency-pricing` (quotare un deal), `brand-outreach` (trovare e contattare brand), `creator-audit` (valutare un talento, diagnosticare un canale), `media-kit` (generare le schede), `campaign-report` (tracciamento e report).
+`.claude/skills/`: `agency-pricing` (quotare un deal), `brand-outreach` (trovare e contattare brand), `creator-audit` (valutare un talento, diagnosticare un canale), `media-kit` (generare le schede), `campaign-report` (tracciamento e report), `trial-reels` (crescita Instagram: testare gli hook in trial prima di pubblicare).
 
 Quando impari qualcosa di riutilizzabile sul mestiere dell'agenzia, aggiornane una o creane una nuova: è così che il repo migliora.
 
